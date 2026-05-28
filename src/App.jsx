@@ -34,10 +34,10 @@ const App = () => {
           <Billing />
           <Business />
           <CardDeal />
+          <Testimonials />
           <Clients />
           <CTA />
           <Footer />
-          <Testimonials />
         </div>
       </div>
     </div>
